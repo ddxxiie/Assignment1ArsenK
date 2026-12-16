@@ -59,10 +59,7 @@ This image shows the output from running `Main` after compiling the Java files.
 
 ## Reflection (personalize before submission)
 
-Use this as a starting point and revise it to reflect your own experience: “In this project, I practiced creating Java classes and objects, using private fields with getters and setters, and processing arrays of objects with loops. I also learned how one class can contain objects of another class.”
-
-Add a second sentence or paragraph describing a challenge you actually encountered while writing or running the program and how you solved it. Replace this note with your own experience before submitting.
-
+As part of this project, I practiced creating classes and objects in Java, using private fields with accessor methods (getters and setters), and processing arrays of objects using loops. Furthermore, I learned how one class can contain objects of another class. The assignment included several challenging tasks, such as uploading files, pushing code to the GitHub platform, and writing the code itself.
 ## Repository structure
 
 ```text
