@@ -20,7 +20,7 @@ The `Course` class stores its name, instructor, and a fixed-size array of studen
 
 ## Compile and run
 
-Install a Java Development Kit (JDK), then open a terminal in the `src` directory and run:
+Install a Java Development Kit (JDK), then open a terminal in the `main` directory and run:
 
 ```sh
 javac *.java
