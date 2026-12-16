@@ -53,7 +53,7 @@ Array calculations:
 
 Program output:
 
-![Program output](docs/screenshots/program-output.png)
+![Program output](program-output.png)
 
 This image shows the output from running `Main` after compiling the Java files.
 
