@@ -60,19 +60,7 @@ This image shows the output from running `Main` after compiling the Java files.
 ## Reflection (personalize before submission)
 
 As part of this project, I practiced creating classes and objects in Java, using private fields with accessor methods (getters and setters), and processing arrays of objects using loops. Furthermore, I learned how one class can contain objects of another class. The assignment included several challenging tasks, such as uploading files, pushing code to the GitHub platform, and writing the code itself.
-## Repository structure
 
-```text
-assignment1-student-management/
-├── src/
-│   ├── Student.java
-│   ├── Course.java
-│   └── Main.java
-├── docs/
-│   └── screenshots/
-├── README.md
-└── .gitignore
-```
 
 ## Suggested Git commit sequence
 
